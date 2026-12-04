@@ -3,7 +3,7 @@
 **App:** Yeti Escape (`com.cybermaya.yetiescape`)  
 **Effective date:** 4 December 2026  
 **Developer:** Shaunak Ganorkar  
-**Privacy contact:** cybermaya.publication@gmail.com
+**Privacy contact:** cybermaya.publication&#64;gmail.com
 
 ## Information stored by the game
 
@@ -29,4 +29,4 @@ If the app's data practices change, this policy will be updated before or when t
 
 ## Contact
 
-For questions about this policy, contact **cybermaya.publication@gmail.com**.
+For questions about this policy, contact **cybermaya.publication&#64;gmail.com**.
